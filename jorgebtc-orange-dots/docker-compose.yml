@@ -17,6 +17,7 @@ services:
       # On Umbrel, mainnet data and prices go ONLY through the node's Mempool app.
       SOURCES: "node"
       NODE_URL: "http://$APP_MEMPOOL_IP:$APP_MEMPOOL_PORT"
+      NODE_FIXED: "true"
       # Tx links open in the user's browser: "auto" = same host, port 3006.
       NODE_EXPLORER_URL: "auto"
       # Practice networks (worthless coins) use public mempool.space. Set to "false" to disable them.
