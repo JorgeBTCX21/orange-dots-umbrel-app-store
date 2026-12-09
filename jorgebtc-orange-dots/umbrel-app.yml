@@ -4,7 +4,7 @@ name: Orange Dots
 tagline: Every bitcoin entry on the price chart, with your cost basis
 icon: https://raw.githubusercontent.com/JorgeBTCX21/orange-dots/main/app/icon.svg
 category: bitcoin
-version: "0.1.0"
+version: "0.1.1"
 port: 8735
 description: >-
   Paste an output descriptor or xpub (multisig supported) and Orange Dots draws

@@ -19,7 +19,7 @@ Details: [PRIVACY.md](https://github.com/JorgeBTCX21/orange-dots/blob/main/PRIVA
 
 ## Maintainer checklist for a new version
 
-1. In the main repository, push a tag such as `v0.1.0`. The **Docker image** workflow builds the image for amd64 and arm64 and publishes it to `ghcr.io/jorgebtcx21/orange-dots`.
+1. In the main repository, push a tag such as `v0.1.1`. The **Docker image** workflow builds the image for amd64 and arm64 and publishes it to `ghcr.io/jorgebtcx21/orange-dots`.
 2. The first time only: in GitHub, *Packages → orange-dots → Package settings*, set the visibility to **Public**.
 3. Copy the digest from the workflow summary into `jorgebtc-orange-dots/docker-compose.yml` (in place of `REPLACE_WITH_DIGEST`), and update `version` and `releaseNotes` in `umbrel-app.yml`.
 4. Commit and push this repository. Umbrel shows the update.
