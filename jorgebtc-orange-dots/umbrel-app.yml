@@ -23,7 +23,7 @@ submission: https://github.com/JorgeCrego/orange-dots
 repo: https://github.com/JorgeCrego/orange-dots
 support: https://github.com/JorgeCrego/orange-dots/issues
 gallery:
-  - https://raw.githubusercontent.com/JorgeCrego/orange-dots/main/docs/screenshot.jpg
+  - https://raw.githubusercontent.com/JorgeCrego/orange-dots/main/docs/screenshot-light.png
 releaseNotes: >-
   First release.
 dependencies:
