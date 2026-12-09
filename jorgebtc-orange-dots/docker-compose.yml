@@ -9,7 +9,7 @@ services:
 
   web:
     # Pin the digest printed by the GitHub Actions run (Docker image workflow).
-    image: ghcr.io/jorgecrego/orange-dots:0.1.0@sha256:REPLACE_WITH_DIGEST
+    image: ghcr.io/jorgebtcx21/orange-dots:0.1.0@sha256:REPLACE_WITH_DIGEST
     user: "1000:1000"
     init: true
     restart: on-failure

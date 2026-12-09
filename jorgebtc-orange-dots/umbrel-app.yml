@@ -2,7 +2,7 @@ manifestVersion: 1
 id: jorgebtc-orange-dots
 name: Orange Dots
 tagline: Every bitcoin entry on the price chart, with your cost basis
-icon: https://raw.githubusercontent.com/JorgeCrego/orange-dots/main/app/icon.svg
+icon: https://raw.githubusercontent.com/JorgeBTCX21/orange-dots/main/app/icon.svg
 category: bitcoin
 version: "0.1.0"
 port: 8735
@@ -17,13 +17,13 @@ description: >-
   and no mainnet address leaves your node. Read-only, it never asks for private keys.
   Testnet4 and signet are available for practice.
 developer: Jorge Crego
-website: https://github.com/JorgeCrego/orange-dots
+website: https://github.com/JorgeBTCX21/orange-dots
 submitter: Jorge Crego
-submission: https://github.com/JorgeCrego/orange-dots
-repo: https://github.com/JorgeCrego/orange-dots
-support: https://github.com/JorgeCrego/orange-dots/issues
+submission: https://github.com/JorgeBTCX21/orange-dots
+repo: https://github.com/JorgeBTCX21/orange-dots
+support: https://github.com/JorgeBTCX21/orange-dots/issues
 gallery:
-  - https://raw.githubusercontent.com/JorgeCrego/orange-dots/main/docs/screenshot-light.png
+  - https://raw.githubusercontent.com/JorgeBTCX21/orange-dots/main/docs/screenshot-light.png
 releaseNotes: >-
   First release.
 dependencies:
