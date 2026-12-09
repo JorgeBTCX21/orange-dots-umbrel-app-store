@@ -9,8 +9,7 @@ services:
 
   web:
     # Pin the digest printed by the GitHub Actions run (Docker image workflow).
-    # TODO before publishing 0.1.2: replace with ghcr.io/jorgebtcx21/orange-dots:0.1.2@sha256:<digest>
-    image: ghcr.io/jorgebtcx21/orange-dots:0.1.1@sha256:7fb6d5be2be4171a35da10d2014742e72687e90e9e895df1811cd659c5c50e15
+    image: ghcr.io/jorgebtcx21/orange-dots:0.1.2@sha256:1de8c5119dafbcb51a456511c0425359e39043b47268fd01fae74c2ac5c8cfb2
     user: "1000:1000"
     init: true
     restart: on-failure
