@@ -9,16 +9,39 @@ services:
 
   web:
     # Pin the digest printed by the GitHub Actions run (Docker image workflow).
+    # TODO before publishing 0.1.2: replace with ghcr.io/jorgebtcx21/orange-dots:0.1.2@sha256:<digest>
     image: ghcr.io/jorgebtcx21/orange-dots:0.1.1@sha256:7fb6d5be2be4171a35da10d2014742e72687e90e9e895df1811cd659c5c50e15
     user: "1000:1000"
     init: true
     restart: on-failure
+    # Hardening: the app writes nothing but the optional password hash in /data.
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
     environment:
-      # On Umbrel, mainnet data and prices go ONLY through the node's Mempool app.
-      SOURCES: "node"
+      # On Umbrel, mainnet data and prices go ONLY through your own node.
+      SOURCES: "node,electrum"
+      DEFAULT_SOURCE: "electrum"
       NODE_URL: "http://$APP_MEMPOOL_IP:$APP_MEMPOOL_PORT"
       NODE_FIXED: "true"
+      # Addresses from your Electrs or Fulcrum (Fulcrum exports the same APP_ELECTRS_* variables).
+      # With neither installed this reads "tcp://:" and the source turns itself off.
+      ELECTRUM_URL: "tcp://$APP_ELECTRS_NODE_IP:$APP_ELECTRS_NODE_PORT"
+      ELECTRUM_FIXED: "true"
       # Tx links open in the user's browser: "auto" = same host, port 3006.
       NODE_EXPLORER_URL: "auto"
-      # Practice networks (worthless coins) use public mempool.space. Set to "false" to disable them.
+      # Practice networks (worthless coins) use mempool.space, always through Umbrel's Tor:
+      # your home IP is never shown to it. If Tor is not answering, nothing is sent.
       TESTNETS: "true"
+      TOR: "always"
+      TOR_PROXY: "$TOR_PROXY_IP:$TOR_PROXY_PORT"
+      # Behind Umbrel's own login, the page arrives as umbrel.local, its IP or its Tailscale name.
+      ALLOWED_HOSTS: "*"
+      # Optional extra password for this app (on top of Umbrel's login), kept as a hash here.
+      AUTH_FILE: "/data/auth.json"

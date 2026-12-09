@@ -4,7 +4,7 @@ name: Orange Dots
 tagline: Every bitcoin entry on the price chart, with your cost basis
 icon: https://raw.githubusercontent.com/JorgeBTCX21/orange-dots/main/app/icon.svg
 category: bitcoin
-version: "0.1.1"
+version: "0.1.2"
 port: 8735
 description: >-
   Paste an output descriptor or xpub (multisig supported) and Orange Dots draws
@@ -13,9 +13,11 @@ description: >-
   amount and price, with a link to the transaction in your Mempool.
 
 
-  On Umbrel everything is queried from your own Mempool app: nothing is stored
-  and no mainnet address leaves your node. Read-only, it never asks for private keys.
-  Testnet4 and signet are available for practice.
+  On Umbrel your addresses are looked up on your own Electrs or Fulcrum (or your
+  Mempool app if neither is installed) and prices come from your Mempool app:
+  nothing is stored and no mainnet address leaves your node. Read-only, it never
+  asks for private keys. Testnet4 and signet are available for practice, always
+  through Umbrel's Tor. You can add a password for the app on top of Umbrel's login.
 developer: Jorge Crego
 website: https://github.com/JorgeBTCX21/orange-dots
 submitter: Jorge Crego
@@ -25,7 +27,9 @@ support: https://github.com/JorgeBTCX21/orange-dots/issues
 gallery:
   - https://raw.githubusercontent.com/JorgeBTCX21/orange-dots/main/docs/screenshot-light.png
 releaseNotes: >-
-  First release.
+  Addresses from your Electrs or Fulcrum when installed (faster), test networks
+  always through Umbrel's Tor, optional app password, hardened container, cancel
+  button, euro/dollar switch and shorter form.
 dependencies:
   - mempool
 path: ""
