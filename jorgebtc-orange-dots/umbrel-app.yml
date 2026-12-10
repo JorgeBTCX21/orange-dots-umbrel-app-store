@@ -4,7 +4,7 @@ name: Orange Dots
 tagline: Every bitcoin entry on the price chart, with your cost basis
 icon: https://raw.githubusercontent.com/JorgeBTCX21/orange-dots/main/app/icon.svg
 category: bitcoin
-version: "0.1.2"
+version: "0.1.3"
 port: 8735
 description: >-
   Paste an output descriptor or xpub (multisig supported) and Orange Dots draws
@@ -27,9 +27,10 @@ support: https://github.com/JorgeBTCX21/orange-dots/issues
 gallery:
   - https://raw.githubusercontent.com/JorgeBTCX21/orange-dots/main/docs/screenshot-light.png
 releaseNotes: >-
-  Addresses from your Electrs or Fulcrum when installed (faster), test networks
-  always through Umbrel's Tor, optional app password, hardened container, cancel
-  button, euro/dollar switch and shorter form.
+  Fixes the balance when coins arrive and leave in the same block, and prices
+  that could mix two currencies after cancelling a currency change. The app
+  password now holds against simultaneous guesses, and a damaged password file
+  keeps the app locked. Progress is counted address by address.
 dependencies:
   - mempool
 path: ""
